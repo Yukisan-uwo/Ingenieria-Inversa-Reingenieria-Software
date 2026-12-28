@@ -1,4 +1,4 @@
-# Ingeniería inversa y reingeniería de software
+# Ingeniería inversa y reingeniería de software (Este apartado lo hice medianamente con Inteligencia Artificcial ya que solo es el consolidado de todo, para tomar en cuenta)
 
 Práctica individual de Mantenimiento de Software de la Universidad Técnica Estatal de Quevedo (UTEQ).
 
@@ -28,14 +28,12 @@ Durante la reconstrucción también se corrigieron importaciones faltantes y ref
 - `jar/`: archivo JAR corregido, listo para ejecutar.
 - `evidencias/`: capturas del procedimiento, desde la ejecución original hasta la validación del nuevo JAR.
 
-## Ejecución del proyecto
+## Ejecución del proyecto, aqui pongo lo que use en si, por si hay algun problema de compatibilidad
 
-1. Disponer de Apache NetBeans con soporte Java y un JDK compatible con la configuración del proyecto. Se recomienda JDK 21.
+1. Disponer de Apache NetBeans 32 con soporte Java y JDK 25, versión utilizada para compilar y generar el archivo JAR.
 2. Abrir NetBeans y seleccionar **File > Open Project**.
 3. Seleccionar la carpeta `AplicacionContable`.
 4. Ejecutar **Clean and Build** y luego **Run Project**. La clase principal es `contable.Main`.
-
-El programa utiliza Java Swing y BigDecimal; no requiere dependencias externas ni base de datos.
 
 Para ejecutar el JAR desde la raíz del repositorio en PowerShell:
 
